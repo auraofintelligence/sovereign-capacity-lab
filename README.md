@@ -72,3 +72,7 @@ The worked case and every annual row are in `data/australian-opportunity-case.js
 The compact explorer uses dropdowns for the graph and adjustable variable, with one active value beside the plot. Extended methods and comparison/export tools sit in a small expandable menu. The complete detailed inputs remain below.
 
 The Australian opportunity is integrated into the research manuscript, its two-page executive summary and the current Word edition in `documents`. The 37-page Word edition has 87 cited sources and 202 hyperlinks. `scripts/build_research_docx.py` reproduces its document structure from the public manuscript and source register using python-docx and lxml; render and visually verify any rebuilt edition before publishing.
+
+## Cities for 2045
+
+The 7 November 2026 integrated [city requirements workbench](https://auraofintelligence.github.io/sovereign-capacity-lab/cities-2045.html) connects the earlier generation-city thought experiment to editable population, volume, resource, manufacturing and delivery assumptions. `data/city2045-brief.json`, `data/cities-2045.txt` and `assets/city2045.mjs` preserve the dated brief and model. The 20-million-person Quandamooka design and 100-million-plus Australian population are hypothetical scenarios, not forecasts, planning approvals, cultural authority or engineering specifications. Excavation, fitted structures and functioning life support remain separate delivery requirements. The integrated research edition and scenario calculator do not establish feasibility or funding.
